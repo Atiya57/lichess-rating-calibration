@@ -1,0 +1,7 @@
+*.pgn
+*.pgn.bz2
+*.pgn.zst
+node_modules/
+dist/
+.vite/
+*.bak

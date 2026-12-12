@@ -1,0 +1,15 @@
+Guess (written before I saw any results): I'm 80% sure the standard formula is within 1 percentage point of the truth.
+
+December result: only about 2 of 20 bins were within 1 point. The largest gap was about 6.3 points. My guess was wrong.
+
+January prediction (written before opening the January test set):
+- Model B will have a better score than Model A on January: I'm 90% sure.
+- Model B's average gap on January will be under 1 percentage point: I'm 95% sure.
+- Model B's average gap will be bigger on January than it was on December: I'm 97% sure.
+
+January result (test set opened once, on the day I ran open_test.py):
+- Model B beat Model A on score: TRUE (-0.27820 vs -0.27970).
+- Model B average gap under 1 point: TRUE (0.34 points).
+- Model B average gap bigger than December: TRUE, but only barely (0.34 vs 0.32), probably noise.
+- Model A average gap was 2.88 points, Model B 0.34 points.
+- Model B's largest single gap grew from 1.64 to 2.98 points.
